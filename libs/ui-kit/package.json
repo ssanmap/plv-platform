@@ -1,0 +1,9 @@
+{
+  "name": "@plv/ui-kit",
+  "version": "0.0.3",
+  "peerDependencies": {
+    "@angular/common": "^21.1.0",
+    "@angular/core": "^21.1.0"
+  },
+  "sideEffects": false
+}

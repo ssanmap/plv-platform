@@ -1,0 +1,33 @@
+# Dependencias
+node_modules/
+.pnpm-store/
+
+# Salidas de compilación (Dist)
+dist/
+tmp/
+out-tsc/
+bazel-out/
+
+# IDEs y Editores
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs y Temporales
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+nx-cloud.log
+error.log
+
+# Archivos de empaquetado local (los que generamos con npm pack)
+*.tgz
+
+# OS
+.DS_Store
+Thumbs.db

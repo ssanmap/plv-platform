@@ -1,0 +1,24 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@plv/ui-kit": ["libs/ui-kit/src/index.ts"],
+      "@plv/core": ["libs/core-logic/src/index.ts"],
+      "@plv-platform/pubsub": ["libs/pubsub/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
